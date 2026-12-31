@@ -1,4 +1,4 @@
-/* Create2be – Divi Form Enhancements 1.0.2 */
+/* Create2be – Divi Form Enhancements 1.1.0 */
 (function () {
     'use strict';
     const translations = {
