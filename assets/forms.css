@@ -1,0 +1,56 @@
+/* Create2be – Divi Form Enhancements 1.0.2 */
+.et_pb_contact_form .et_pb_contact_field_checkbox label,
+.et_pb_contact_form .et_pb_contact_field_radio label {
+    display: flex !important;
+    align-items: flex-start;
+    gap: 10px;
+}
+.et_pb_contact_form .et_pb_contact_field_checkbox label > i,
+.et_pb_contact_form .et_pb_contact_field_radio label > i {
+    flex-shrink: 0;
+    margin-right: 0 !important;
+    margin-top: 3px;
+}
+/* Target only conventional inputs, never the consent wrapper. */
+.et_pb_contact_form .et_pb_contact_field input.et_contact_error:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+.et_pb_contact_form .et_pb_contact_field textarea.et_contact_error,
+.et_pb_contact_form .et_pb_contact_field select.et_contact_error {
+    border: 1px solid #d63638 !important;
+    background-color: #fff8f8 !important;
+}
+.et_pb_contact_form .c2b-field-error {
+    display: block;
+    color: #a61b1b;
+    font-size: 13px;
+    line-height: 1.4;
+    margin-top: 5px;
+    font-weight: 400;
+}
+.et_pb_contact_form_container .et-pb-contact-message:has(ul > li) {
+    background-color: #fff5f5;
+    border-left: 3px solid #d63638;
+    color: #a61b1b;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.et_pb_contact_form_container .et-pb-contact-message ul[data-c2b-hidden],
+.et_pb_contact_form_container .et-pb-contact-message ul:empty {
+    display: none !important;
+}
+.et_pb_contact_form_container .et-pb-contact-message p[data-c2b-summary] {
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+/* Harmonisation des couleurs des choix invalides. */
+.et_pb_contact .et_pb_contact_form .et_pb_contact_field.et_contact_error input[type="checkbox"] + label i,
+.et_pb_contact .et_pb_contact_form .et_pb_contact_field.et_contact_error input[type="radio"] + label i {
+    border: 1px solid #a61b1b !important;
+}
+
+.et_pb_contact .et_pb_contact_form .et_pb_contact_field.et_contact_error input[type="checkbox"] + label {
+    color: #a61b1b !important;
+}
