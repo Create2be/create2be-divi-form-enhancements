@@ -1,12 +1,14 @@
 # Create2be – Divi Form Enhancements
 
+**[⬇ Download the plugin (ZIP)](https://github.com/Create2be/create2be-divi-form-enhancements/releases/latest/download/create2be-divi-form-enhancements.zip)** — do not use the green **Code** button, which does not provide an installable version.
+
 Improves how errors are displayed in Divi contact forms, in English, French and Dutch.
 
 **Version** 1.0.2 · **WordPress** 6.4 or later · **PHP** 7.4 or later · **Divi**
 
 ## Installation
 
-1. [Download the latest version](https://github.com/Create2be/create2be-divi-form-enhancements/releases/latest/download/create2be-divi-form-enhancements.zip) (ZIP).
+1. Download the ZIP with the link above.
 2. In WordPress, go to **Plugins → Add Plugin → Upload Plugin**.
 3. Select the ZIP, install it, then activate the plugin.
 
